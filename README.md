@@ -2,11 +2,16 @@
 
 ## About Me
 
-I'm a Full-Stack Software Engineer with expertise in Java and Python.
+I'm a Full-Stack Software Engineer working mainly with Python, TypeScript, and Java, from system architecture and backend services to user interfaces and deployment.
 
-I’m passionate about software architecture, creating scalable and secure solutions, and leading successful projects. My role includes hands-on coding, designing solid architectures, and setting up reliable deployments on Kubernetes and cloud platforms.
+I'm passionate about software architecture, creating scalable and secure solutions, and leading successful projects. My role includes hands-on coding, designing solid architectures, and setting up reliable deployments on Kubernetes and cloud platforms.
 
-I also work with Kubernetes-native AI infrastructure, GPU workloads, model serving, observability, and scalable OSINT/data-processing platforms.
+What I've been building lately:
+
+- **Developer tools for working with AI agents**, such as [orca-taiga](https://github.com/bogdancstrike/orca-taiga), which takes a story from the board to a pull request.
+- **Local-first and self-hosted apps** that keep your data on your own machines, such as [Noter](https://github.com/bogdancstrike/Noter), [Convo](https://github.com/bogdancstrike/convo), and [image-organizer](https://github.com/bogdancstrike/image-organizer).
+- **Application foundations**, such as [nucleus](https://github.com/bogdancstrike/nucleus) and [qf-framework-fastapi](https://github.com/bogdancstrike/qf-framework-fastapi), so new projects start with sign-in, permissions, and reliable messaging in place.
+- **On-premises AI and data platforms**: model serving, GPU workloads, text enrichment, transcription, OSINT, and observability.
 
 ---
 
