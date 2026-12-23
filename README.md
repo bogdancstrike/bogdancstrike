@@ -88,13 +88,13 @@ I have experience with a wide range of technologies, including:
 - **[nemotron-transcribe](https://github.com/bogdancstrike/nemotron-transcribe)**: A private, self-hosted transcription studio for Nemotron 3.5 Transcribe, with audio/video uploads, transcript review, speaker identification, and local inference.
 - **[jev-pipeline-analysis](https://github.com/bogdancstrike/jev-pipeline-analysis)**: An on-premises text enrichment pipeline offering up to 15 analyses, including entity extraction, topic classification, sentiment, risk assessment, and event clustering.
 
-#### Kubernetes & GPU Infrastructure
-- **[HAMi-kubernetes-gpu-partitioning-demo](https://github.com/bogdancstrike/HAMi-kubernetes-gpu-partitioning-demo)**: A Kubernetes GPU partitioning demo using HAMi, focused on GPU sharing, resource optimization, and AI workload scheduling.
-
 #### Frameworks & Backend Engineering
 - **[qf-framework-fastapi](https://github.com/bogdancstrike/qf-framework-fastapi)**: An async-first FastAPI and asyncio framework for HTTP APIs and reliable Kafka worker pipelines, including bounded concurrency, retries, Redis-backed joins, and observability.
+- **[nucleus](https://github.com/bogdancstrike/nucleus)**: An enterprise application template with a React and Flask stack, Keycloak SSO, roles and permissions, dashboards, reports, search, and an AI assistant.
 
 #### Applications & Developer Tools
+- **[orca-taiga](https://github.com/bogdancstrike/orca-taiga)**: An unofficial Taiga plugin for Orca with Kanban boards, sprints, and issues in the sidebar, and stories handed to coding agents that return a pull request. [Available on orca.dev](https://orca.dev/plugins/bogdancstrike/orca-taiga).
+- **[Noter](https://github.com/bogdancstrike/Noter)**: A fast, local-first desktop workspace for Markdown notes, reusable templates, infinite whiteboards, diagrams, and a connected knowledge graph.
 - **[Convo](https://github.com/bogdancstrike/convo)**: A self-hosted organizational messaging platform with end-to-end encrypted chats, groups, channels, audio/video calls, Keycloak SSO, and web/Android clients (pre-release).
 - **[image-organizer](https://github.com/bogdancstrike/image-organizer)**: A local-first photo and video organizer with intelligent categorization, face recognition, photo culling, semantic search, and reversible file operations.
 - **[codenotch-ubuntu](https://github.com/bogdancstrike/codenotch-ubuntu)**: A GNOME Shell desktop notch for Ubuntu displaying AI coding assistant usage limits, clock, weather, and system metrics.
